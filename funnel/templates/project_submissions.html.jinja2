@@ -41,15 +41,13 @@
   <div class="page-card">
     {% if project.cfp_state.HAS_PROPOSALS -%}
       <div class="project-section" id="submissions">
-        {%- if project.current_roles.editor %}
-          <div>
-            <form class="mui--pull-left search search--50  search--icon mui--z1">
-              <div class="textfield">
-                <input class="field-search" id="search" type="text" name="key" value="" placeholder="{% trans %}Search titles…{% endtrans %}" />{{ faicon(icon='search', baseline=false, css_class='search-form__icon') }}
-              </div>
-            </form>
-          </div>
-        {%- endif %}
+        <div>
+          <form class="mui--pull-left search search--50  search--icon mui--z1">
+            <div class="textfield">
+              <input class="field-search" id="search" type="text" name="key" value="" placeholder="{% trans %}Search titles…{% endtrans %}" />{{ faicon(icon='search', baseline=false, css_class='search-form__icon') }}
+            </div>
+          </form>
+        </div>
       </div>
       {{ proposal_list(submissions, project, css_class="page-card__card", spa=true) }}
     {%- endif %}
